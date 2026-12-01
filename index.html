@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reporte académico de análisis de bitácoras: indicadores cuantitativos, patrones de hábitos y plan de mejora." />
+  <meta name="theme-color" content="#0a0e0d" />
+  <title>Análisis de Bitácoras · Reporte Académico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">
+          <strong>Bitácora · Análisis</strong>
+          <span>Reporte académico</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#resumen">Resumen</a>
+        <a href="#personal">Bitácora personal</a>
+        <a href="#liderazgo">Liderazgo</a>
+        <a href="#patrones">Patrones</a>
+        <a href="#habitos">Hábitos</a>
+        <a href="#observaciones">Alcance</a>
+        <a href="#evaluacion">Evaluación</a>
+        <a href="#plan">Plan de mejora</a>
+        <a href="#conclusion">Conclusión</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+
+    <!-- ========== RESUMEN ========== -->
+    <section class="section hero" id="resumen" aria-labelledby="resumen-title">
+      <div class="section-inner">
+        <p class="eyebrow">Reporte académico · Análisis de bitácoras</p>
+        <h1 class="hero-title" id="resumen-title">
+          Análisis de patrones y hábitos a partir de <span class="accent">dos bitácoras</span>
+        </h1>
+        <p class="hero-subtitle">
+          Reporte cuantitativo y cualitativo basado en ocho entradas de bitácora personal
+          y ocho entradas de la materia de Liderazgo. Presenta indicadores de frecuencia
+          temática, patrones de trabajo y un plan de mejora a corto plazo.
+        </p>
+
+        <div class="kpi-grid" role="list">
+          <article class="kpi-card" role="listitem" data-accent="green">
+            <p class="kpi-label">Entradas analizadas</p>
+            <p class="kpi-value" data-counter="16">0</p>
+            <p class="kpi-hint">8 personales + 8 de Liderazgo</p>
+          </article>
+
+          <article class="kpi-card" role="listitem" data-accent="purple">
+            <p class="kpi-label">Cobertura de registro</p>
+            <p class="kpi-value" data-counter="100" data-suffix="%">0%</p>
+            <p class="kpi-hint">8 de 8 días consecutivos</p>
+          </article>
+
+          <article class="kpi-card" role="listitem" data-accent="green">
+            <p class="kpi-label">Temas académicos</p>
+            <p class="kpi-value" data-counter="87.5" data-suffix="%">0%</p>
+            <p class="kpi-hint">Presente en 7 de 8 entradas</p>
+          </article>
+
+          <article class="kpi-card" role="listitem" data-accent="purple">
+            <p class="kpi-label">Autoconciencia</p>
+            <p class="kpi-value" data-counter="9" data-suffix="/10">0/10</p>
+            <p class="kpi-hint">Fortaleza principal detectada</p>
+          </article>
+
+          <article class="kpi-card" role="listitem" data-accent="green">
+            <p class="kpi-label">Estrés o autocrítica</p>
+            <p class="kpi-value" data-counter="62.5" data-suffix="%">0%</p>
+            <p class="kpi-hint">Aparece en 5 de 8 entradas</p>
+          </article>
+
+          <article class="kpi-card" role="listitem" data-accent="purple">
+            <p class="kpi-label">Aplicación sostenida</p>
+            <p class="kpi-value" data-counter="5.5" data-suffix="/10">0/10</p>
+            <p class="kpi-hint">Área de oportunidad prioritaria</p>
+          </article>
+        </div>
+
+        <div class="callout callout-green">
+          <span class="callout-icon" aria-hidden="true">✦</span>
+          <p>
+            <strong>Idea central del análisis:</strong> la bitácora evidencia alta capacidad
+            de reflexión y autoconocimiento, junto con un área de oportunidad clara en
+            sistematización, constancia y comunicación dentro de equipos de trabajo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BITÁCORA PERSONAL ========== -->
+    <section class="section" id="personal" aria-labelledby="personal-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Bitácora personal · Indicadores</p>
+          <h2 class="section-title" id="personal-title">Frecuencia temática en las entradas</h2>
+          <p class="section-desc">
+            Distribución de los temas registrados a lo largo de las ocho entradas de la
+            bitácora personal. Los indicadores son agregados: se reportan categorías y
+            frecuencias, no anécdotas individuales.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <div class="card chart-card">
+            <div class="chart-head">
+              <h3>Temas por frecuencia</h3>
+              <p class="chart-hint">Porcentaje de entradas en que aparece</p>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chartPersonal" aria-label="Gráfica de frecuencia de temas" role="img"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Lectura de los indicadores</h3>
+            <ul class="insight-list">
+              <li>
+                <span class="badge badge-green">Académico</span>
+                Es el eje dominante de la semana: tareas, exámenes y proyectos aparecen
+                en casi todas las entradas.
+              </li>
+              <li>
+                <span class="badge badge-purple">Estrés</span>
+                Aparece en más de la mitad de los días, asociado a carga académica y
+                autoevaluación del desempeño.
+              </li>
+              <li>
+                <span class="badge badge-green">Social</span>
+                Amistades, proyectos grupales y actividades extracurriculares son fuente
+                de motivación y también de tensión organizativa.
+              </li>
+              <li>
+                <span class="badge badge-purple">Bienestar</span>
+                Rutina, ejercicio, descanso y alimentación aparecen de forma intermitente,
+                lo que anticipa un patrón de autocuidado inconsistente bajo presión.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BITÁCORA DE LIDERAZGO ========== -->
+    <section class="section" id="liderazgo" aria-labelledby="liderazgo-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Bitácora de Liderazgo · Indicadores</p>
+          <h2 class="section-title" id="liderazgo-title">Temas trabajados en la materia</h2>
+          <p class="section-desc">
+            Ocho entradas registradas del 09/09 al 05/10. Se observa buen manejo conceptual
+            y autobservación; el siguiente nivel es traducir ese marco en prácticas
+            sostenidas de coordinación y comunicación.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <div class="card chart-card">
+            <div class="chart-head">
+              <h3>Distribución de temas</h3>
+              <p class="chart-hint">Porcentaje de entradas por tema</p>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chartLiderazgo" aria-label="Gráfica de temas de liderazgo" role="img"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Conceptos trabajados en la materia</h3>
+            <div class="chip-group">
+              <span class="chip">Modelo 5C</span>
+              <span class="chip">Conocer · Colaborar · Confiar · Comunicar · Coordinar</span>
+              <span class="chip">Roles y objetivos</span>
+              <span class="chip">FODA</span>
+              <span class="chip">Plan 8Ps</span>
+              <span class="chip">Comunicación asertiva</span>
+              <span class="chip">Motivación diferenciada</span>
+              <span class="chip">Preguntas 5W</span>
+              <span class="chip">Análisis organizacional</span>
+            </div>
+            <p class="muted">
+              La autoevaluación identifica sesgos recurrentes: tendencia autocrática bajo
+              presión, impaciencia con ritmos ajenos y dificultad para validar que el
+              mensaje llegó claro al equipo. Reconocerlos es la base del siguiente nivel
+              de práctica.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PATRONES ========== -->
+    <section class="section" id="patrones" aria-labelledby="patrones-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Análisis cualitativo</p>
+          <h2 class="section-title" id="patrones-title">Patrones identificados</h2>
+          <p class="section-desc">
+            Siete patrones detectados al cruzar ambas bitácoras. Cada uno se presenta con
+            descripción, evidencia general, riesgo y recomendación. No se exponen
+            anécdotas personales: solo categorías de conducta observadas.
+          </p>
+        </header>
+
+        <div class="accordion" id="accordionPatrones">
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">01</span>
+              <span class="accordion-title">Alta reflexión y baja sistematización</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                El autor registra con detalle sus procesos, pero cuando aparecen ambigüedad
+                o estrés, la reflexión se convierte en rumiación y la acción se retrasa.
+              </p>
+              <ul>
+                <li><strong>Evidencia:</strong> descripciones extensas de situaciones, seguidas de postergación de tareas o de decisiones.</li>
+                <li><strong>Riesgo:</strong> acumulación de pendientes y sensación de pérdida de control.</li>
+                <li><strong>Recomendación:</strong> protocolos externos que conviertan intención en pasos pequeños y verificables.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">02</span>
+              <span class="accordion-title">Productividad moralizada</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Aparece la idea de que el valor personal depende del rendimiento. El propio
+                autor la cuestiona en la bitácora, pero la culpa sigue operando cuando
+                descansa o no avanza tareas.
+              </p>
+              <ul>
+                <li><strong>Riesgo:</strong> medir el valor personal por la productividad y aumentar la ansiedad de fondo.</li>
+                <li><strong>Recomendación:</strong> incluir descanso, sueño y ejercicio como parte del rendimiento sostenible.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">03</span>
+              <span class="accordion-title">Iniciativa alta y confianza baja en equipo</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                El autor toma iniciativa, pero desconfía de que el equipo aporte. Cuando
+                el grupo no funciona como espera, tiende a pasar de “yo lidero” a
+                “yo me aíslo y lo hago solo”.
+              </p>
+              <ul>
+                <li><strong>Puente con el modelo 5C:</strong> reforzar <em>Conocer</em> (roles, objetivos, reglas) y <em>Comunicar</em> (validar instrucciones y pedir retroalimentación).</li>
+                <li><strong>Recomendación:</strong> reuniones breves con acta: objetivo, roles, entregables, fechas y canal.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">04</span>
+              <span class="accordion-title">Autocrítica que requiere aterrizaje objetivo</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                La reflexión detecta errores con precisión, pero en ocasiones los convierte
+                en identidad (“no sirvo”), en lugar de tratarlos como eventos ajustables.
+              </p>
+              <ul>
+                <li><strong>Recomendación:</strong> sustituir juicios globales por formulaciones específicas y orientadas a método.</li>
+                <li><strong>Meta:</strong> valorar la gravedad real de una situación antes de emitir conclusiones sobre la propia capacidad.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">05</span>
+              <span class="accordion-title">Motivación con dependencia externa</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                La motivación fluctúa según factores externos (validación social, estímulos
+                afectivos o reconocimiento). Es esperable, pero riesgoso si la disciplina
+                depende de ellos.
+              </p>
+              <ul>
+                <li><strong>Recomendación:</strong> anclar la constancia a metas propias y a objetivos internos verificables.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">06</span>
+              <span class="accordion-title">Autocuidado inconsistente bajo estrés académico</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Se observa actividad física, pero también desvelos, alimentación irregular
+                y descanso insuficiente. El autocuidado compite con la escuela y pierde
+                cuando la carga aumenta.
+              </p>
+              <ul>
+                <li><strong>Riesgo:</strong> ciclo de culpa y desgaste que reduce energía y concentración.</li>
+                <li><strong>Recomendación:</strong> horario fijo de sueño y actividad física programada en 2–3 días no negociables.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-index">07</span>
+              <span class="accordion-title">Liderazgo: marco conceptual sólido, práctica en desarrollo</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Existe buen dominio de conceptos (5C, roles, FODA, 8Ps) y autobservación
+                honesta. La práctica muestra tendencia autocrática bajo presión, impaciencia
+                con ritmos ajenos y poca validación del mensaje.
+              </p>
+              <ul>
+                <li><strong>Siguiente nivel:</strong> diseñar condiciones para que el equipo funcione sin depender del líder.</li>
+                <li><strong>Práctica:</strong> escucha activa, resumen de la postura ajena antes de opinar y reconocimiento positivo.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HÁBITOS ========== -->
+    <section class="section" id="habitos" aria-labelledby="habitos-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Hábitos de trabajo</p>
+          <h2 class="section-title" id="habitos-title">Hábitos a mantener y a modificar</h2>
+          <p class="section-desc">
+            Mapa general de hábitos identificados en el análisis. Los indicadores marcados
+            reflejan la autoevaluación actual del autor; el progreso se conserva en este
+            navegador como herramienta de seguimiento.
+          </p>
+        </header>
+
+        <div class="progress-global">
+          <div class="progress-global-head">
+            <span>Hábitos activos</span>
+            <strong id="habitsProgressLabel">0 / 0</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="habitsProgressBar">
+            <div class="progress-fill" id="habitsProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- MANTENER -->
+          <div class="card habit-card habit-keep">
+            <header class="habit-head">
+              <span class="habit-pill pill-green">Consolidados</span>
+              <h3>Hábitos a mantener</h3>
+            </header>
+
+            <ul class="habit-list" id="listKeep">
+              <li class="habit-item" data-habit="escribir">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Registro escrito y reflexión</strong>
+                    <small>Permite detectar patrones y sostener autobservación.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="apoyo">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Búsqueda de apoyo y mentoría</strong>
+                    <small>Indicador de autogestión, no de debilidad.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="iniciativa">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Iniciativa y aprendizaje experiencial</strong>
+                    <small>Participación en hackathons, proyectos y actividades académicas.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="gym">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Actividad física regular</strong>
+                    <small>Cuando se realiza, regula estrés y energía; programar 2–3 días fijos.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="ocio">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Ocio regulado</strong>
+                    <small>Descanso con límites claros, sin culpa y sin desplazar pendientes críticos.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="casa">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Corresponsabilidad doméstica</strong>
+                    <small>Tareas del hogar como productividad real y orden mental.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="aprender">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Documentación de aprendizajes</strong>
+                    <small>Registrar tres aprendizajes por evento o proyecto.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="autoevaluacion">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Autoevaluación en liderazgo</strong>
+                    <small>Convertir cada crítica en una acción medible.</small>
+                  </span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <!-- MODIFICAR -->
+          <div class="card habit-card habit-drop">
+            <header class="habit-head">
+              <span class="habit-pill pill-purple">En desarrollo</span>
+              <h3>Hábitos a modificar</h3>
+            </header>
+
+            <ul class="habit-list" id="listDrop">
+              <li class="habit-item" data-habit="procrastinar">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Evitación ante la ambigüedad</strong>
+                    <small>Reemplazo: regla de los 5 minutos con el primer paso accionable.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="desvelo">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Desvelos compensatorios</strong>
+                    <small>Reemplazo: hora límite de cierre y continuar al día siguiente.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="fumar">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Uso de sustancias como regulador de estrés</strong>
+                    <small>Reemplazo: caminata breve, hidratación, respiración guiada.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="comer">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Alimentación emocional</strong>
+                    <small>Reemplazo: preparación anticipada y porciones definidas.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="compras">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Compras impulsivas</strong>
+                    <small>Reemplazo: regla de 48 horas para compras no esenciales.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="rumiar">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Rumiación afectiva</strong>
+                    <small>Reemplazo: escritura breve y espera de 24 horas antes de decidir.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="autocrítica">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Autocrítica global</strong>
+                    <small>Reemplazo: lenguaje específico orientado a método.</small>
+                  </span>
+                </label>
+              </li>
+              <li class="habit-item" data-habit="aislarme">
+                <label>
+                  <input type="checkbox" />
+                  <span class="habit-check" aria-hidden="true"></span>
+                  <span class="habit-body">
+                    <strong>Aislamiento del equipo</strong>
+                    <small>Reemplazo: reunión breve con roles definidos y acta.</small>
+                  </span>
+                </label>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ALCANCE ========== -->
+    <section class="section" id="observaciones" aria-labelledby="observaciones-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Alcance del reporte</p>
+          <h2 class="section-title" id="observaciones-title">Contenido incluido y contenido reservado</h2>
+          <p class="section-desc">
+            La bitácora personal contiene información íntima. Este reporte prioriza el
+            análisis académico sobre la anécdota y declara explícitamente qué se incluye
+            y qué se reserva por confidencialidad.
+          </p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Pestañas de alcance">
+          <button class="tab is-active" role="tab" id="tab-say" aria-controls="panel-say" aria-selected="true">
+            Contenido incluido
+          </button>
+          <button class="tab" role="tab" id="tab-omit" aria-controls="panel-omit" aria-selected="false">
+            Contenido reservado
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel is-active" id="panel-say" role="tabpanel" aria-labelledby="tab-say">
+            <div class="card">
+              <ul class="quote-list">
+                <li>Análisis cuantitativo de frecuencia temática en ambas bitácoras.</li>
+                <li>Patrones generales de trabajo, organización y hábitos.</li>
+                <li>Autoevaluación cualitativa por competencias.</li>
+                <li>Plan de mejora a corto plazo con acciones medibles.</li>
+                <li>Indicadores agregados de la bitácora de Liderazgo.</li>
+              </ul>
+              <p class="muted">
+                El reporte se limita a categorías y frecuencias. Las anécdotas que sirven
+                como evidencia se describen de forma genérica, sin identificar personas ni
+                situaciones específicas.
+              </p>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-omit" role="tabpanel" aria-labelledby="tab-omit" hidden>
+            <div class="card">
+              <ul class="omit-list">
+                <li>Identidades y nombres de terceros.</li>
+                <li>Detalles de relaciones personales o afectivas.</li>
+                <li>Información clínica o de salud mental.</li>
+                <li>Consumo de sustancias.</li>
+                <li>Anécdotas íntimas de autoimagen o alimentación.</li>
+                <li>Expresiones de desesperanza o autolesión.</li>
+              </ul>
+              <p class="muted">
+                La bitácora original se conserva como fuente íntegra fuera de este documento.
+                Omitir este contenido no niega lo vivido: distingue lo académicamente
+                relevante de lo estrictamente privado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EVALUACIÓN ========== -->
+    <section class="section" id="evaluacion" aria-labelledby="evaluacion-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Autoevaluación por competencias</p>
+          <h2 class="section-title" id="evaluacion-title">Rúbrica cualitativa</h2>
+          <p class="section-desc">
+            Las notas son una traducción cualitativa del análisis, no una calificación
+            oficial. Su función es evidenciar fortalezas y áreas de oportunidad de forma
+            comparable.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="card-title">Rúbrica</h3>
+            <ul class="score-list">
+              <li class="score-row" data-score="9">
+                <div class="score-meta"><span>Autoconciencia</span><strong>9/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Reconoce fortalezas y áreas de oportunidad con honestidad.</p>
+              </li>
+              <li class="score-row" data-score="9">
+                <div class="score-meta"><span>Reflexión escrita</span><strong>9/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Registra causas, emociones y aprendizajes con evidencia.</p>
+              </li>
+              <li class="score-row" data-score="8">
+                <div class="score-meta"><span>Iniciativa</span><strong>8/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Busca apoyo, proyectos extracurriculares y experiencias aplicadas.</p>
+              </li>
+              <li class="score-row" data-score="6">
+                <div class="score-meta"><span>Organización personal</span><strong>6/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Planifica, pero falla bajo estrés o ambigüedad.</p>
+              </li>
+              <li class="score-row" data-score="5">
+                <div class="score-meta"><span>Constancia académica</span><strong>5/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Avances intermitentes, con episodios de evitación.</p>
+              </li>
+              <li class="score-row" data-score="5">
+                <div class="score-meta"><span>Gestión emocional</span><strong>5/10</strong></div>
+                <div class="score-track"><div class="score-fill"></div></div>
+                <p class="score-note">Identifica emociones, con dificultad para regularlas bajo presión.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card chart-card">
+            <div class="chart-head">
+              <h3>Vista radial</h3>
+              <p class="chart-hint">Perfil de competencias</p>
+            </div>
+            <div class="chart-wrap chart-wrap-radar">
+              <canvas id="chartCompetencias" aria-label="Gráfica radial de competencias" role="img"></canvas>
+            </div>
+            <div class="summary-row">
+              <div class="summary-item">
+                <span class="summary-label">Reflexión y autoconciencia</span>
+                <strong class="summary-value accent-green">7 / 10</strong>
+              </div>
+              <div class="summary-item">
+                <span class="summary-label">Aplicación sostenida</span>
+                <strong class="summary-value accent-purple">5.5 / 10</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PLAN DE MEJORA ========== -->
+    <section class="section" id="plan" aria-labelledby="plan-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Plan de mejora</p>
+          <h2 class="section-title" id="plan-title">Acciones para las próximas dos semanas</h2>
+          <p class="section-desc">
+            Siete acciones concretas derivadas del análisis. Los indicadores marcados
+            reflejan el seguimiento actual; el progreso se conserva en este navegador.
+          </p>
+        </header>
+
+        <div class="progress-global">
+          <div class="progress-global-head">
+            <span>Acciones completadas</span>
+            <strong id="planProgressLabel">0 / 7</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="planProgressBar">
+            <div class="progress-fill" id="planProgressFill"></div>
+          </div>
+        </div>
+
+        <ol class="timeline" id="planTimeline">
+          <li class="timeline-item" data-step="1">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Revisión semanal estructurada</strong>
+                <small>Tres prioridades académicas, dos de bienestar y una financiera.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="2">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Regla de los 5 minutos</strong>
+                <small>Ante ansiedad por una tarea, escribir el primer paso y ejecutarlo 5 minutos.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="3">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Reunión de equipo con acta</strong>
+                <small>Objetivo, roles, entregables, fechas y canal. Validar instrucciones con el equipo.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="4">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Cierre de pantallas y sueño</strong>
+                <small>Hora límite para tareas y evitar desvelos compensatorios.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="5">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Actividad física programada</strong>
+                <small>Dos a tres días fijos, no condicionados a “si queda tiempo”.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="6">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Presupuesto semanal</strong>
+                <small>Gastos fijos, materiales y ocio. Regla de 48 horas para compras no esenciales.</small>
+              </span>
+            </label>
+          </li>
+          <li class="timeline-item" data-step="7">
+            <label class="timeline-label">
+              <input type="checkbox" />
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-body">
+                <strong>Bitácora de liderazgo con acción</strong>
+                <small>Cada crítica se cierra con la frase “la próxima vez haré X”.</small>
+              </span>
+            </label>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONCLUSIÓN ========== -->
+    <section class="section" id="conclusion" aria-labelledby="conclusion-title">
+      <div class="section-inner">
+        <header class="section-head">
+          <p class="eyebrow">Cierre del reporte</p>
+          <h2 class="section-title" id="conclusion-title">Conclusión</h2>
+        </header>
+
+        <div class="conclusion-grid">
+          <article class="card conclusion-card">
+            <h3>Lo que muestra el análisis</h3>
+            <p>
+              Alta autoconciencia e iniciativa. Bajo estrés, la reflexión se vuelve
+              rumiación, la organización se resiente y el trabajo en equipo se vuelve
+              fuente de ansiedad.
+            </p>
+          </article>
+
+          <article class="card conclusion-card">
+            <h3>En liderazgo</h3>
+            <p>
+              Marco conceptual sólido (5C, roles, FODA, 8Ps), pero práctica desigual:
+              tendencia autocrática bajo presión, impaciencia y poca validación del
+              mensaje. El siguiente nivel es diseñar condiciones para que el equipo
+              funcione sin depender del líder.
+            </p>
+          </article>
+
+          <article class="card conclusion-card">
+            <h3>Fortaleza principal</h3>
+            <p class="accent-green">Reflexión escrita y búsqueda de apoyo.</p>
+          </article>
+
+          <article class="card conclusion-card">
+            <h3>Área prioritaria</h3>
+            <p class="accent-purple">Sistematización y regulación del diálogo interno.</p>
+          </article>
+        </div>
+
+        <blockquote class="final-quote">
+          <p>
+            “El análisis evidencia que el autor cuenta con alta capacidad reflexiva e
+            iniciativa. El siguiente paso es convertir ese autoconocimiento en protocolos
+            de trabajo sostenibles y en comunicación clara dentro de equipos.”
+          </p>
+          <footer>— Cierre del reporte académico</footer>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Bitácora · Análisis</p>
+      <p class="muted">Reporte académico. Contenido íntimo omitido por confidencialidad.</p>
+      <a href="#top" class="footer-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
